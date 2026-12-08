@@ -1,5 +1,5 @@
 /* Royal Checkers offline support: keeps the game files on the device so it opens without internet. */
-var CACHE = 'rck-v1';
+var CACHE = 'rck-v3';
 var FILES = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 
 self.addEventListener('install', function (e) {

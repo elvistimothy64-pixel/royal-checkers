@@ -2,7 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
+.promo { display: flex; gap: 12px; align-items: center; text-align: left; padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); }
+.promo .pico { flex: none; width: 52px; height: 52px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--gold-dim); display: grid; place-items: center; font-size: 28px; line-height: 1; }
+.promo b { display: block; font-size: 16px; } .promo small { display: block; color: var(--ink-dim); font-size: 12px; line-height: 1.35; margin-top: 2px; }
+.promo a.plink { display: inline-block; margin-top: 8px; padding: 7px 12px; border-radius: 6px; background: var(--gold); color: #0f0f10; font-weight: 700; font-size: 13px; text-decoration: none; }
+.adtag { font: 600 10px/1 var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-dim); text-align: center; }
+</style>
 <title>Royal Checkers</title>
 <meta name="description" content="Play checkers against the computer or a friend. Works offline.">
 <meta name="theme-color" content="#0f0f10">
@@ -322,7 +328,6 @@ button:disabled { cursor: not-allowed; }
 .perks li small { display: block; color: var(--ink-dim); font-size: 12px; margin-top: 2px; }
 .paymsg { margin: 0; padding: 10px 12px; border-radius: 8px; background: var(--surface-2); font-size: 13px; }
 .paycard .btn-primary { width: 100%; }
-.adpromo{display:block;line-height:0}.adpromo img{width:auto;max-width:100%;max-height:44vh;border-radius:14px;border:1px solid #3c3c42;margin:0 auto}
 .paylater { background: none; border: 0; color: var(--ink-dim); font-size: 14px; padding: 6px; text-decoration: underline; text-underline-offset: 3px; }
 @media (prefers-reduced-motion: no-preference) {
   .paywall:not([hidden]) .paycard { animation: payUp .35s cubic-bezier(.2,.8,.2,1); }
@@ -344,6 +349,21 @@ button:disabled { cursor: not-allowed; }
 .disc.w .crown { fill: #2a2a2e; } .disc.b .crown { fill: #f2f2f2; }
 .sq.must { box-shadow: inset 0 0 0 3px rgba(240, 130, 60, .95); }
 .sq.hintmv.must { box-shadow: inset 0 0 0 4px #3b82f6; }
+
+.promo { display: flex; gap: 12px; align-items: center; text-align: left; padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); }
+.promo .pico { flex: none; width: 52px; height: 52px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--gold-dim); display: grid; place-items: center; font-size: 28px; line-height: 1; }
+.promo b { display: block; font-size: 16px; } .promo small { display: block; color: var(--ink-dim); font-size: 12px; line-height: 1.35; margin-top: 2px; }
+.promo a.plink { display: inline-block; margin-top: 8px; padding: 7px 12px; border-radius: 6px; background: var(--gold); color: #0f0f10; font-weight: 700; font-size: 13px; text-decoration: none; }
+.rulepick { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; padding: 12px; text-align: left; border: 1px solid var(--gold-dim); border-radius: 8px; background: var(--surface-2); }
+.rulepick b { display: block; font-size: 15px; } .rulepick small { color: var(--ink-dim); font-size: 12px; }
+.rulepick .rpgo { flex: none; font: 700 11px/1 var(--body); letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
+.rulesline { text-align: center; font: 600 11px/1 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-dim); margin: 0 0 8px; }
+.rlsearch { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font-size: 16px; }
+.rlhead h3 { margin: 0 0 6px; font: 700 20px/1.2 var(--display); letter-spacing: .04em; } .rlhead p { margin: 0 0 6px; line-height: 1.5; }
+.rlhead .rlc { color: var(--ink-dim); font-size: 13px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; } .chips span { padding: 5px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2); font-size: 12px; }
+#rules .lnpage { display: flex; flex-direction: column; gap: 10px; } #rules .lnlist, #rules #rlList { display: flex; flex-direction: column; gap: 10px; }
+.adtag { font: 600 10px/1 var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-dim); text-align: center; }
 </style>
 <style>
 /* Intro: a studio card, then the title screen, then the menu. */
@@ -416,6 +436,10 @@ button:disabled { cursor: not-allowed; }
         <button type="button" data-val="online" disabled title="Online play is coming next">Online soon</button>
       </div>
     </div>
+    <div class="field" id="f-rules">
+      <span class="lab" id="lab-rules">Country rules</span>
+      <button type="button" class="rulepick" id="openRules" aria-labelledby="lab-rules rpName"><span><b id="rpName"></b><small id="rpSub"></small></span><span class="rpgo">Change</span></button>
+    </div>
     <div class="field" id="f-level">
       <div class="lvhead"><span class="lab" id="lab-level">Level</span><span class="lvprog" id="lvProg"></span></div>
       <div class="ladder" id="ladder" role="group" aria-labelledby="lab-level"></div>
@@ -457,7 +481,7 @@ button:disabled { cursor: not-allowed; }
     <button type="button" class="btn-second" id="openHist">Game history</button>
     <button type="button" class="btn-second" id="openLearn">Learn checkers</button>
     <button type="button" class="btn-second" id="openPrem">Royal Premium</button>
-    <p class="note">Works without an internet connection.</p>
+    <p class="note" id="offNote">Checking offline mode...</p>
   </section>
 
   <section id="history" class="card" hidden aria-label="Game history">
@@ -470,6 +494,7 @@ button:disabled { cursor: not-allowed; }
 
   <section id="learn" class="card" hidden aria-label="Learn checkers">
     <div class="hhead"><h2>Learn checkers</h2><button type="button" class="btn" id="lnBack">Back</button></div>
+    <p class="note">These lessons teach English / American rules. For other countries, open Country rules in the menu.</p>
     <div class="lnlist" id="lnList"></div>
     <div class="lnpage" id="lnPage" hidden>
       <div class="mini" id="lnBoard"></div>
@@ -480,7 +505,27 @@ button:disabled { cursor: not-allowed; }
     <p class="note" id="lnNote">Lessons 1 to 3 are free. Premium unlocks every lesson.</p>
   </section>
 
+  <section id="rules" class="card" hidden aria-label="Country rules">
+    <div class="hhead"><h2>Country rules</h2><button type="button" class="btn" id="rlBack">Back</button></div>
+    <div id="rlList">
+      <p class="note">Pick your country to play checkers the way it is played there.</p>
+      <div class="seg" id="rlTabs" role="group" aria-label="Browse by"><button type="button" data-val="country" aria-pressed="true">By country</button><button type="button" data-val="rules" aria-pressed="false">By rules</button></div>
+      <input type="search" id="rlSearch" class="rlsearch" placeholder="Search a country" aria-label="Search a country" autocomplete="off">
+      <div class="lnlist" id="rlRows"></div>
+      <p class="note">Rules can differ between towns and clubs, especially in Africa. These are the main common rules for each country.</p>
+    </div>
+    <div class="lnpage" id="rlPage" hidden>
+      <div class="rlhead" id="rlHead"></div>
+      <div class="mini" id="rlBoard"></div>
+      <h3 id="rlPT"></h3>
+      <p id="rlPX"></p>
+      <div class="lnnav"><button type="button" class="btn" id="rlPrev">Previous</button><span id="rlCount"></span><button type="button" class="btn gold" id="rlNext">Next</button></div>
+      <button type="button" class="btn-primary" id="rlPlay">Play with these rules</button>
+    </div>
+  </section>
+
   <section id="game" hidden aria-label="Game">
+    <div class="rulesline" id="rulesLine"></div>
     <div class="stage">
       <div class="bar" id="barTop">
         <div class="who"><span class="chip" id="chipTop"></span><span class="name" id="nameTop"></span><span class="caps" id="capTop"></span></div>
@@ -562,8 +607,9 @@ button:disabled { cursor: not-allowed; }
 </div>
 <div class="paywall" id="adBox" hidden role="dialog" aria-modal="true" aria-labelledby="adTitle" style="z-index:70">
   <div class="paycard">
-    <h2 id="adTitle">Ad &middot; Royal Chess Arena</h2>
-    <a class="adpromo" href="https://elvistimothy64-pixel.github.io/royal-chess-arena/" target="_blank" rel="noopener"><img alt="Royal Chess Arena. Tap to play." src="data:image/jpeg;base64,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"></a>
+    <h2 id="adTitle">Ad</h2>
+    <p class="adtag">Sponsored by SIVLE Games</p>
+    <div class="promo"><span class="pico" aria-hidden="true">&#9818;</span><span><b>Royal Chess Arena</b><small>Play chess against 10 opponents, learn with lessons and hints.</small><a class="plink" href="https://elvistimothy64-pixel.github.io/royal-chess-arena/" target="_blank" rel="noopener">Play it free</a></span></div>
     <div class="adcount" id="adCount">5</div>
     <button type="button" class="btn-primary" id="adDone" disabled>Please wait...</button>
     <button type="button" class="paylater" id="adSkip">Skip (no reward)</button>
@@ -571,65 +617,113 @@ button:disabled { cursor: not-allowed; }
 </div>
 
 <script>
-/* Royal Checkers: rules engine + computer opponent (English / American draughts, 8x8).
+/* Royal Checkers: rules engine + computer opponent (many draughts variants: board size, backward capture, flying kings, majority rule).
    Board: 64 squares, index 0 = a8 ... 63 = h1. Playable squares are the dark ones (row+col odd).
    'w' / 'b' = men, 'W' / 'B' = kings. White moves up the board and moves first. Capturing is compulsory. */
 (function (root) {
   'use strict';
-  var FILES = 'abcdefgh';
-  function sqName(i) { return FILES[i & 7] + (8 - (i >> 3)); }
-  function sqIndex(n) { return (8 - parseInt(n[1], 10)) * 8 + FILES.indexOf(n[0]); }
+  var FILES = 'abcdefghijkl';
+  function sqName(i, n) { n = n || 8; return FILES[i % n] + (n - Math.floor(i / n)); }
+  function sqIndex(s, n) { n = n || 8; return (n - parseInt(s.slice(1), 10)) * n + FILES.indexOf(s[0]); }
   function colorOf(p) { return p === 'w' || p === 'W' ? 'w' : 'b'; }
   function isKing(p) { return p === 'W' || p === 'B'; }
   var KD = [[-1, -1], [-1, 1], [1, -1], [1, 1]];
   var WD = [[-1, -1], [-1, 1]], BD = [[1, -1], [1, 1]];
-  function dirsFor(p) { return isKing(p) ? KD : (p === 'w' ? WD : BD); }
 
-  function Game() { this.reset(); }
+  /* Rule sets. menBack: men may capture backwards. flying: kings slide any distance. majority: you must take the most pieces.
+     crown: what happens when a man reaches the far row during a capture: 'stop' = turn ends, crowned; 'continue' = crowned and keeps
+     capturing as a king (Russian); 'pass' = not crowned unless the capture ends there. parity: 1 = dark squares are playable
+     (bottom-left square is dark), 0 = mirrored board. */
+  var VARIANTS = {
+    english:  { id: 'english',  n: 8,  menBack: false, flying: false, majority: false, crown: 'stop',     parity: 1 },
+    russian:  { id: 'russian',  n: 8,  menBack: true,  flying: true,  majority: false, crown: 'continue', parity: 1 },
+    brazilian:{ id: 'brazilian',n: 8,  menBack: true,  flying: true,  majority: true,  crown: 'pass',     parity: 1 },
+    pool:     { id: 'pool',     n: 8,  menBack: true,  flying: true,  majority: false, crown: 'stop',     parity: 1 },
+    tanzanian:{ id: 'tanzanian',n: 8,  menBack: false, flying: true,  majority: false, crown: 'stop',     parity: 1 },
+    czech:    { id: 'czech',    n: 8,  menBack: false, flying: true,  majority: true,  crown: 'stop',     parity: 1 },
+    nigerian: { id: 'nigerian', n: 10, menBack: true,  flying: true,  majority: false, crown: 'pass',     parity: 0 },
+    intl:     { id: 'intl',     n: 10, menBack: true,  flying: true,  majority: true,  crown: 'pass',     parity: 1 },
+    canadian: { id: 'canadian', n: 12, menBack: true,  flying: true,  majority: true,  crown: 'pass',     parity: 1 }
+  };
+  var VARIANT_ORDER = ['english', 'russian', 'brazilian', 'pool', 'tanzanian', 'czech', 'nigerian', 'intl', 'canadian'];
+  function rowsPerSide(v) { return (v.n - 2) / 2; }
+  function isDark(v, r, c) { return ((r + c) & 1) === v.parity; }
+
+  function Game(variantId) { this.v = VARIANTS[variantId || 'english']; this.reset(); }
   Game.prototype.reset = function () {
-    var b = new Array(64), i, r, c;
-    for (i = 0; i < 64; i++) b[i] = null;
-    for (r = 0; r < 8; r++) for (c = 0; c < 8; c++) {
-      if (((r + c) & 1) === 0) continue;
-      if (r < 3) b[r * 8 + c] = 'b'; else if (r > 4) b[r * 8 + c] = 'w';
+    var v = this.v, n = v.n, k = rowsPerSide(v), b = new Array(n * n), i, r, c;
+    for (i = 0; i < b.length; i++) b[i] = null;
+    for (r = 0; r < n; r++) for (c = 0; c < n; c++) {
+      if (!isDark(v, r, c)) continue;
+      if (r < k) b[r * n + c] = 'b'; else if (r >= n - k) b[r * n + c] = 'w';
     }
     this.board = b; this.turn = 'w'; this.stack = []; this.half = 0; this.keys = [this.key()];
   };
   Game.prototype.key = function () { return this.board.map(function (p) { return p || '.'; }).join('') + this.turn; };
 
-  function jumpsFrom(b, start, sq, p, path, caps, out) {
-    var r0 = sq >> 3, c0 = sq & 7, found = false, ds = dirsFor(p), enemy = colorOf(p) === 'w' ? 'b' : 'w';
-    for (var k = 0; k < ds.length; k++) {
-      var mr = r0 + ds[k][0], mc = c0 + ds[k][1], lr = r0 + 2 * ds[k][0], lc = c0 + 2 * ds[k][1];
-      if (lr < 0 || lr > 7 || lc < 0 || lc > 7) continue;
-      var mid = mr * 8 + mc, land = lr * 8 + lc, mp = b[mid];
-      if (!mp || colorOf(mp) !== enemy || caps.indexOf(mid) >= 0) continue;
-      if (b[land] && land !== start) continue;
-      found = true;
-      var crown = !isKing(p) && ((p === 'w' && lr === 0) || (p === 'b' && lr === 7));
-      var np = path.concat([land]), nc = caps.concat([mid]);
-      if (crown) out.push({ from: start, to: land, path: np, caps: nc, promo: true });
-      else jumpsFrom(b, start, land, p, np, nc, out);
+  /* all capture sequences for the piece on sq0 */
+  function genJumps(g, sq0, out) {
+    var v = g.v, n = v.n, b = g.board, p0 = b[sq0], color = colorOf(p0), king0 = isKing(p0);
+    var endRow = color === 'w' ? 0 : n - 1, fly = v.flying;
+    function inb(r, c) { return r >= 0 && r < n && c >= 0 && c < n; }
+    b[sq0] = null;
+    function rec(sq, king, path, caps, res) {
+      var r0 = (sq / n) | 0, c0 = sq % n, any = false;
+      var ds = (king || v.menBack) ? KD : (color === 'w' ? WD : BD);
+      for (var k = 0; k < ds.length; k++) {
+        var dr = ds[k][0], dc = ds[k][1], r = r0 + dr, c = c0 + dc;
+        if (king && fly) while (inb(r, c) && !b[r * n + c]) { r += dr; c += dc; }
+        if (!inb(r, c)) continue;
+        var mid = r * n + c, mp = b[mid];
+        if (!mp || colorOf(mp) === color || caps.indexOf(mid) >= 0) continue;
+        var lands = [], lr = r + dr, lc = c + dc;
+        if (king && fly) { while (inb(lr, lc) && !b[lr * n + lc]) { lands.push(lr * n + lc); lr += dr; lc += dc; } }
+        else if (inb(lr, lc) && !b[lr * n + lc]) lands.push(lr * n + lc);
+        if (!lands.length) continue;
+        any = true;
+        var nc = caps.concat([mid]), cont = [], term = [];
+        for (var li = 0; li < lands.length; li++) {
+          var land = lands[li], np = path.concat([land]), onEnd = ((land / n) | 0) === endRow, nk = king;
+          if (!king && onEnd && v.crown === 'stop') { term.push({ from: sq0, to: land, path: np, caps: nc, promo: true }); continue; }
+          if (!king && onEnd && v.crown === 'continue') nk = true;
+          var sub = [];
+          if (rec(land, nk, np, nc, sub)) { for (var si = 0; si < sub.length; si++) cont.push(sub[si]); }
+          else term.push({ from: sq0, to: land, path: np, caps: nc, promo: !king0 && (nk || onEnd) });
+        }
+        var use = cont.length ? cont : term;
+        for (var ui = 0; ui < use.length; ui++) res.push(use[ui]);
+      }
+      return any;
     }
-    if (!found && caps.length) out.push({ from: start, to: sq, path: path, caps: caps, promo: false });
+    rec(sq0, king0, [sq0], [], out);
+    b[sq0] = p0;
   }
   Game.prototype.legal = function () {
-    var b = this.board, t = this.turn, jumps = [], steps = [], sq, p;
-    for (sq = 0; sq < 64; sq++) {
+    var v = this.v, n = v.n, b = this.board, t = this.turn, jumps = [], steps = [], sq, p, N = n * n;
+    for (sq = 0; sq < N; sq++) {
       p = b[sq]; if (!p || colorOf(p) !== t) continue;
-      jumpsFrom(b, sq, sq, p, [sq], [], jumps);
+      genJumps(this, sq, jumps);
     }
-    if (jumps.length) return jumps;
-    for (sq = 0; sq < 64; sq++) {
+    if (jumps.length) {
+      if (v.majority) {
+        var mx = 0, i;
+        for (i = 0; i < jumps.length; i++) if (jumps[i].caps.length > mx) mx = jumps[i].caps.length;
+        jumps = jumps.filter(function (m) { return m.caps.length === mx; });
+      }
+      return jumps;
+    }
+    var endRow = t === 'w' ? 0 : n - 1;
+    for (sq = 0; sq < N; sq++) {
       p = b[sq]; if (!p || colorOf(p) !== t) continue;
-      var ds = dirsFor(p), r = sq >> 3, c = sq & 7;
+      var king = isKing(p), ds = king ? KD : (t === 'w' ? WD : BD), r = (sq / n) | 0, c = sq % n;
       for (var k = 0; k < ds.length; k++) {
         var nr = r + ds[k][0], nc = c + ds[k][1];
-        if (nr < 0 || nr > 7 || nc < 0 || nc > 7) continue;
-        var to = nr * 8 + nc;
-        if (b[to]) continue;
-        var crown = !isKing(p) && ((p === 'w' && nr === 0) || (p === 'b' && nr === 7));
-        steps.push({ from: sq, to: to, path: [sq, to], caps: [], promo: crown });
+        while (nr >= 0 && nr < n && nc >= 0 && nc < n && !b[nr * n + nc]) {
+          var to = nr * n + nc;
+          steps.push({ from: sq, to: to, path: [sq, to], caps: [], promo: !king && nr === endRow });
+          if (!(king && v.flying)) break;
+          nr += ds[k][0]; nc += ds[k][1];
+        }
       }
     }
     return steps;
@@ -652,7 +746,7 @@ button:disabled { cursor: not-allowed; }
   };
   Game.prototype.count = function (color) {
     var n = 0, k = 0;
-    for (var i = 0; i < 64; i++) { var p = this.board[i]; if (p && colorOf(p) === color) { n++; if (isKing(p)) k++; } }
+    for (var i = 0; i < this.board.length; i++) { var p = this.board[i]; if (p && colorOf(p) === color) { n++; if (isKing(p)) k++; } }
     return { total: n, kings: k };
   };
   Game.prototype.status = function (legal) {
@@ -665,20 +759,22 @@ button:disabled { cursor: not-allowed; }
     return { over: false };
   };
   Game.prototype.san = function (m) {
-    return m.path.map(sqName).join(m.caps.length ? 'x' : '-');
+    var n = this.v.n;
+    return m.path.map(function (q) { return sqName(q, n); }).join(m.caps.length ? 'x' : '-');
   };
 
   /* ---------- evaluation and search ---------- */
   function evaluate(g) {              // score for the side to move
-    var b = g.board, s = 0, sq, p, r, c, v;
-    for (sq = 0; sq < 64; sq++) {
+    var v = g.v, n = v.n, b = g.board, s = 0, sq, p, r, c, val, adv = n === 8 ? 4 : 3, kv = v.flying ? 300 : 170;
+    var lo = n / 4, hi = n - n / 4;
+    for (sq = 0; sq < b.length; sq++) {
       p = b[sq]; if (!p) continue;
-      r = sq >> 3; c = sq & 7;
-      var centre = (c >= 2 && c <= 5 && r >= 2 && r <= 5) ? 3 : 0;
-      if (p === 'w') { v = 100 + (7 - r) * 4 + centre + (r === 7 ? 8 : 0); s += v; }
-      else if (p === 'b') { v = 100 + r * 4 + centre + (r === 0 ? 8 : 0); s -= v; }
-      else if (p === 'W') s += 170 + centre;
-      else s -= 170 + centre;
+      r = (sq / n) | 0; c = sq % n;
+      var centre = (c >= lo && c < hi && r >= lo && r < hi) ? 3 : 0;
+      if (p === 'w') { val = 100 + (n - 1 - r) * adv + centre + (r === n - 1 ? 8 : 0); s += val; }
+      else if (p === 'b') { val = 100 + r * adv + centre + (r === 0 ? 8 : 0); s -= val; }
+      else if (p === 'W') s += kv + centre;
+      else s -= kv + centre;
     }
     return g.turn === 'w' ? s : -s;
   }
@@ -757,7 +853,7 @@ button:disabled { cursor: not-allowed; }
     for (var i = 0; i < ms.length; i++) { g.make(ms[i]); n += perft(g, d - 1); g.undo(); }
     return n;
   }
-  var api = { Game: Game, sqName: sqName, sqIndex: sqIndex, colorOf: colorOf, isKing: isKing, LEVELS: LEVELS, levelName: levelName, chooseMove: chooseMove, searchRoot: searchRoot, evaluate: evaluate, perft: perft };
+  var api = { VARIANTS: VARIANTS, VARIANT_ORDER: VARIANT_ORDER, isDark: isDark, rowsPerSide: rowsPerSide, Game: Game, sqName: sqName, sqIndex: sqIndex, colorOf: colorOf, isKing: isKing, LEVELS: LEVELS, levelName: levelName, chooseMove: chooseMove, searchRoot: searchRoot, evaluate: evaluate, perft: perft };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.CheckersEngine = api;
 })(typeof window !== 'undefined' ? window : this);
 
@@ -870,9 +966,9 @@ CH.forEach(function (c) { c.introC = CI[c.n]; });
   /* ---------- settings ---------- */
   var ALLOWED = {
     mode: ['cpu', 'pvp'], level: E.LEVELS.map(function (x, i) { return i + 1; }), side: ['w', 'b', 'random'], coach: ['on', 'off'],
-    time: Object.keys(TIMES), sound: ['on', 'off']
+    time: Object.keys(TIMES), sound: ['on', 'off'], variant: E.VARIANT_ORDER
   };
-  var cfg = { mode: 'cpu', level: 1, side: 'w', coach: 'on', time: 'none', sound: 'on' };
+  var cfg = { mode: 'cpu', level: 1, side: 'w', coach: 'on', time: 'none', sound: 'on', variant: 'english' };
   try {
     var saved = JSON.parse(localStorage.getItem('rck-cfg') || 'null');
     if (saved) for (var k in cfg) if (ALLOWED[k].indexOf(saved[k]) >= 0) cfg[k] = saved[k];
@@ -915,6 +1011,9 @@ CH.forEach(function (c) { c.introC = CI[c.n]; });
       var key = segs[i].getAttribute('data-key'), btns = segs[i].querySelectorAll('button');
       for (var j = 0; j < btns.length; j++) btns[j].setAttribute('aria-pressed', String(btns[j].getAttribute('data-val') === cfg[key]));
     }
+    var vv = RULES[cfg.variant];
+    $('rpName').textContent = vv.name;
+    $('rpSub').textContent = vv.n + 'x' + vv.n + ' · ' + vv.short.replace(/^\d+x\d+, /, '');
     $('f-level').hidden = cfg.mode !== 'cpu';
     renderLadder();
     $('f-side').hidden = cfg.mode !== 'cpu';
@@ -1086,7 +1185,7 @@ CH.forEach(function (c) { c.introC = CI[c.n]; });
     initAudio();
     var human = cfg.side === 'random' ? (Math.random() < 0.5 ? 'w' : 'b') : cfg.side;
     S = {
-      id: ++gameId, game: new E.Game(), mode: cfg.mode, level: cfg.level, human: human,
+      id: ++gameId, game: new E.Game(cfg.variant), variant: cfg.variant, mode: cfg.mode, level: cfg.level, human: human,
       flipped: cfg.mode === 'cpu' && human === 'b',
       sel: -1, prefix: [], legal: null, sans: [], over: null, thinking: false, confirm: null, last: null,
       notice: '', hideResult: false, undos: FREE_UNDOS, hints: FREE_HINTS, hint: null, timed: false, t: { w: 0, b: 0 }, inc: 0, tickAt: 0
@@ -1094,8 +1193,9 @@ CH.forEach(function (c) { c.introC = CI[c.n]; });
     S.legal = S.game.legal();
     var tc = TIMES[cfg.time];
     if (tc) { S.timed = true; S.t.w = S.t.b = tc[0] * 60000; S.inc = tc[1] * 1000; S.tickAt = Date.now(); }
-    $('menu').hidden = true; $('history').hidden = true; $('learn').hidden = true;
+    $('menu').hidden = true; $('history').hidden = true; $('learn').hidden = true; $('rules').hidden = true;
     $('game').hidden = false;
+    $('rulesLine').textContent = RULES[S.variant].name + ' · ' + RULES[S.variant].n + 'x' + RULES[S.variant].n;
     if (cfg.coach === 'on') coachStart(); else coachHide();
     clearInterval(timer);
     timer = setInterval(tick, 200);
@@ -1106,7 +1206,7 @@ CH.forEach(function (c) { c.introC = CI[c.n]; });
     gameId++;
     clearInterval(timer);
     S = null;
-    $('game').hidden = true; $('history').hidden = true; $('learn').hidden = true;
+    $('game').hidden = true; $('history').hidden = true; $('learn').hidden = true; $('rules').hidden = true;
     $('menu').hidden = false;
     syncMenu();
   }
@@ -1339,7 +1439,7 @@ CH.forEach(function (c) { c.introC = CI[c.n]; });
   function saveHistory(res) {
     try {
       var h = loadHist();
-      h.unshift({ t: Date.now(), no: played, mode: S.mode, level: S.level, human: S.human, over: { reason: res.reason, winner: res.winner || null }, moves: S.sans.length });
+      h.unshift({ t: Date.now(), no: played, mode: S.mode, level: S.level, v: S.variant, human: S.human, over: { reason: res.reason, winner: res.winner || null }, moves: S.sans.length });
       localStorage.setItem(HKEY, JSON.stringify(h.slice(0, HMAX)));
     } catch (e) {}
   }
@@ -1356,11 +1456,11 @@ CH.forEach(function (c) { c.introC = CI[c.n]; });
       var res = histResult(r), cpu = r.mode === 'cpu', ch = CH[(r.level || 1) - 1];
       var why = { blocked: 'No moves left', wiped: 'All captured', resign: 'Resigned', time: 'On time', repetition: 'Repetition' }[r.over.reason] || 'Draw';
       return '<div class="hrow"><span class="hav">' + (cpu ? faceSvg(ch, res.k === 'win' ? 'sad' : 'smile') : '⛀') + '</span>' +
-        '<span class="hmid"><b>' + (cpu ? 'vs ' + ch.n : 'Two players') + '</b><small>' + (cpu ? 'Level ' + r.level + ' · ' + E.levelName(r.level) + ' · ' : '') + why + ' · ' + r.moves + ' moves<br>' + fmtDate(r.t) + '</small></span>' +
+        '<span class="hmid"><b>' + (cpu ? 'vs ' + ch.n : 'Two players') + '</b><small>' + (r.v && RULES[r.v] ? RULES[r.v].name + ' · ' : '') + (cpu ? 'Level ' + r.level + ' · ' + E.levelName(r.level) + ' · ' : '') + why + ' · ' + r.moves + ' moves<br>' + fmtDate(r.t) + '</small></span>' +
         '<span class="hres ' + res.k + '">' + res.t + '</span></div>';
     }).join('') : '<p class="hempty">No games yet. Finish a game and it will appear here.</p>';
     $('histClear').hidden = !h.length;
-    $('menu').hidden = true; $('game').hidden = true; $('learn').hidden = true; $('history').hidden = false;
+    $('menu').hidden = true; $('game').hidden = true; $('learn').hidden = true; $('rules').hidden = true; $('history').hidden = false;
   }
   $('openHist').addEventListener('click', showHistory);
   $('histBack').addEventListener('click', function () { $('history').hidden = true; $('menu').hidden = false; });
@@ -1381,7 +1481,7 @@ CH.forEach(function (c) { c.introC = CI[c.n]; });
       var name = S.mode === 'cpu' ? (c === S.human ? 'You' : CH[S.level - 1].n + ' · ' + E.levelName(S.level)) : word(c);
       $('name' + pos).innerHTML = (isCpu ? '<span class="nameav">' + faceSvg(CH[S.level - 1], S.thinking ? 'normal' : 'smile') + '</span>' : '') + name;
       $('chip' + pos).className = 'chip ' + c;
-      var left = c === 'w' ? cw : cb, lost = 12 - (c === 'w' ? cb : cw);   // lost = enemy pieces I captured
+      var left = c === 'w' ? cw : cb, lost = (E.rowsPerSide(S.game.v) * S.game.v.n / 2) - (c === 'w' ? cb : cw);   // lost = enemy pieces I captured
       $('cap' + pos).innerHTML = '<small>' + left + ' left</small>' + (lost ? ' <small>· captured ' + lost + '</small>' : '');
       var bar = $('bar' + pos);
       bar.classList.toggle('active', !S.over && S.game.turn === c);
@@ -1425,19 +1525,22 @@ CH.forEach(function (c) { c.introC = CI[c.n]; });
     } else if (canMove && S.legal.length && S.legal[0].caps.length) {
       S.legal.forEach(function (m) { must[m.from] = true; });
     }
-    for (var k = 0; k < 64; k++) {
-      var sq = S.flipped ? 63 - k : k, r = sq >> 3, c = sq & 7, p = b[sq];
-      var dark = ((r + c) & 1) === 1;
+    var V = S.game.v, N = V.n, bd = $('board');
+    bd.style.gridTemplateColumns = 'repeat(' + N + ', minmax(0, 1fr))';
+    bd.style.gridTemplateRows = 'repeat(' + N + ', minmax(0, 1fr))';
+    for (var k = 0; k < N * N; k++) {
+      var sq = S.flipped ? N * N - 1 - k : k, r = (sq / N) | 0, c = sq % N, p = b[sq];
+      var dark = E.isDark(V, r, c);
       var cls = 'sq ' + (dark ? 'dark' : 'light');
       if (lastSq[sq]) cls += ' last';
       if (selSq[sq]) cls += ' sel';
       if (must[sq]) cls += ' must';
       if (targets[sq] && !p) cls += ' target';
       if (hm[sq]) cls += ' hintmv' + (hm[sq] === 'to' ? ' to' : '');
-      var label = E.sqName(sq) + (p ? ', ' + (colorOf(p) === 'w' ? 'white ' : 'black ') + (E.isKing(p) ? 'king' : 'man') : ', empty');
+      var label = E.sqName(sq, N) + (p ? ', ' + (colorOf(p) === 'w' ? 'white ' : 'black ') + (E.isKing(p) ? 'king' : 'man') : ', empty');
       html += '<button type="button" class="' + cls + '" data-sq="' + sq + '"' + (dark ? '' : ' tabindex="-1" aria-hidden="true"') + ' aria-label="' + label + '">';
-      if (c === (S.flipped ? 7 : 0)) html += '<span class="coord rk">' + (8 - r) + '</span>';
-      if (r === (S.flipped ? 0 : 7)) html += '<span class="coord fl">' + 'abcdefgh'[c] + '</span>';
+      if (c === (S.flipped ? N - 1 : 0)) html += '<span class="coord rk">' + (N - r) + '</span>';
+      if (r === (S.flipped ? 0 : N - 1)) html += '<span class="coord fl">' + 'abcdefghijkl'[c] + '</span>';
       if (p) html += discHtml(p);
       html += '</button>';
     }
@@ -1520,20 +1623,24 @@ CH.forEach(function (c) { c.introC = CI[c.n]; });
     }).join('');
     $('lnList').hidden = false; $('lnPage').hidden = true;
     $('lnNote').hidden = premium;
-    $('menu').hidden = true; $('game').hidden = true; $('history').hidden = true; $('learn').hidden = false;
+    $('menu').hidden = true; $('game').hidden = true; $('history').hidden = true; $('rules').hidden = true; $('learn').hidden = false;
   }
-  function drawMini(pg) {
-    var mark = {}, pcs = {}, sq, i;
-    function add(list, cls) { (list || []).forEach(function (n) { var q = E.sqIndex(n); mark[q] = (mark[q] || '') + ' ' + cls; }); }
-    add(pg.hl, 'last'); add(pg.gr, 'bestmv'); add(pg.dots, 'target');
-    if (pg.start) { var g = new E.Game(); for (sq = 0; sq < 64; sq++) if (g.board[sq]) pcs[sq] = g.board[sq]; }
-    else for (var key in pg.pcs) pg.pcs[key].forEach(function (n) { pcs[E.sqIndex(n)] = key; });
-    var html = '';
-    for (sq = 0; sq < 64; sq++) {
-      var r = sq >> 3, c = sq & 7, dark = ((r + c) & 1) === 1;
+  function drawMiniV(el, v, pcs, mark) {
+    var n = v.n, html = '', sq;
+    el.style.gridTemplateColumns = 'repeat(' + n + ', 1fr)';
+    for (sq = 0; sq < n * n; sq++) {
+      var r = (sq / n) | 0, c = sq % n, dark = E.isDark(v, r, c);
       html += '<div class="sq ' + (dark ? 'dark' : 'light') + (mark[sq] || '') + '">' + (pcs[sq] ? discHtml(pcs[sq]) : '') + '</div>';
     }
-    $('lnBoard').innerHTML = html;
+    el.innerHTML = html;
+  }
+  function drawMini(pg) {
+    var mark = {}, pcs = {}, sq, i, V = E.VARIANTS.english;
+    function add(list, cls) { (list || []).forEach(function (n) { var q = E.sqIndex(n); mark[q] = (mark[q] || '') + ' ' + cls; }); }
+    add(pg.hl, 'last'); add(pg.gr, 'bestmv'); add(pg.dots, 'target');
+    if (pg.start) { var g = new E.Game('english'); for (sq = 0; sq < 64; sq++) if (g.board[sq]) pcs[sq] = g.board[sq]; }
+    else for (var key in pg.pcs) pg.pcs[key].forEach(function (n) { pcs[E.sqIndex(n)] = key; });
+    drawMiniV($('lnBoard'), V, pcs, mark);
   }
   function showLessonPage() {
     var L = LESSONS[LN.i], pg = L.pages[LN.p];
@@ -1554,6 +1661,139 @@ CH.forEach(function (c) { c.introC = CI[c.n]; });
   });
   $('lnPrev').addEventListener('click', function () { if (LN.p === 0) showLearn(); else { LN.p--; showLessonPage(); } });
   $('lnNext').addEventListener('click', function () { if (LN.p >= LESSONS[LN.i].pages.length - 1) showLearn(); else { LN.p++; showLessonPage(); } });
+
+  /* ---------- Country rules ---------- */
+  var RULES = {
+    english:   { name: 'English / American', short: 'short kings', note: 'The checkers played in the USA and the UK. Kings move one square at a time. Men capture forwards only.', countries: ['United States', 'United Kingdom', 'Ireland', 'Australia', 'New Zealand'] },
+    russian:   { name: 'Russian (Shashki)', short: 'flying kings', note: 'Played across Russia and many nearby countries. Men can capture backwards and kings fly. A man that reaches the last row in the middle of a capture becomes a king at once and keeps capturing.', countries: ['Russia', 'Ukraine', 'Belarus', 'Kazakhstan', 'Uzbekistan', 'Kyrgyzstan', 'Georgia', 'Armenia', 'Azerbaijan', 'Moldova', 'Bulgaria'] },
+    brazilian: { name: 'Brazilian', short: 'flying kings, take the most', note: 'International draughts rules on a small 8x8 board. You must always take the most pieces you can.', countries: ['Brazil'] },
+    pool:      { name: 'Pool checkers', short: 'flying kings', note: 'Popular in the Caribbean and East Africa. Men capture backwards and kings fly. You may choose any capture.', countries: ['Jamaica', 'Kenya'] },
+    tanzanian: { name: 'Tanzanian', short: 'flying kings, men capture forward', note: 'Played in Tanzania. Kings fly, but men can only capture forwards.', countries: ['Tanzania'] },
+    czech:     { name: 'Czech', short: 'flying kings, take the most', note: 'Played in the Czech Republic and Slovakia. Men go and capture forwards only, kings fly, and you must take the most pieces.', countries: ['Czech Republic', 'Slovakia'] },
+    nigerian:  { name: 'Nigerian (Draught)', short: 'flying kings', note: 'The big Nigerian game on a 10x10 board with 20 pieces each. Also played in Ghana, where it is called Damii. Rules differ a little from town to town.', countries: ['Nigeria', 'Ghana'] },
+    intl:      { name: 'International 10x10', short: 'take the most', note: 'The world championship game, played in many countries. 10x10 board, 20 pieces each, flying kings, and you must take the most pieces.', countries: ['France', 'Netherlands', 'Belgium', 'Poland', 'Senegal', 'Ivory Coast', 'Mali', 'Benin', 'Burkina Faso', 'DR Congo', 'Suriname', 'Latvia', 'Lithuania'] },
+    canadian:  { name: 'Canadian 12x12', short: 'take the most', note: 'International rules on a big 12x12 board with 30 pieces each.', countries: ['Canada'] }
+  };
+  var COMING = ['Italy', 'Spain', 'Argentina', 'Turkey', 'Thailand', 'South Africa', 'Sri Lanka'];
+  E.VARIANT_ORDER.forEach(function (id) { var v = E.VARIANTS[id]; RULES[id].n = v.n; RULES[id].id = id; });
+  var RL = { tab: 'country', id: null, p: 0, pages: [] };
+
+  function qsq(v, r, c) { return r * v.n + c; }
+  function firstDark(v, r, from, to) { for (var c = from; c <= to; c++) if (E.isDark(v, r, c)) return c; return -1; }
+  function rulePages(id) {
+    var v = E.VARIANTS[id], n = v.n, per = E.rowsPerSide(v) * n / 2, pages = [], g = new E.Game(id), start = {}, i;
+    for (i = 0; i < g.board.length; i++) if (g.board[i]) start[i] = g.board[i];
+    function mk(pcs, dots, gr) { var m = {}; (dots || []).forEach(function (q) { m[q] = ' target'; }); (gr || []).forEach(function (q) { m[q] = (m[q] || '') + ' bestmv'; }); return { pcs: pcs, mark: m }; }
+    var r0 = n - 4, c0 = firstDark(v, r0, 2, n - 4), s;
+    pages.push({ t: 'The board', x: 'The board is ' + n + 'x' + n + ' and you play on the dark squares only. Each player starts with ' + per + ' men. You are White at the bottom and you move first. White moves up the board, Black moves down.', pcs: start, mark: {} });
+    var pm = {}; pm[qsq(v, r0, c0)] = 'w';
+    s = mk(pm, [qsq(v, r0 - 1, c0 - 1), qsq(v, r0 - 1, c0 + 1)]);
+    pages.push({ t: 'How a man moves', x: 'A man moves one square diagonally forward onto an empty square. Men never move sideways. A man cannot move backwards' + (v.menBack ? ', but in this game it CAN jump backwards when capturing.' : '.'), pcs: s.pcs, mark: s.mark });
+    var cc = firstDark(v, r0, 1, n - 3); pm = {}; pm[qsq(v, r0, cc)] = 'w'; pm[qsq(v, r0 - 1, cc + 1)] = 'b';
+    s = mk(pm, [qsq(v, r0 - 2, cc + 2)], [qsq(v, r0 - 1, cc + 1)]);
+    pages.push({ t: 'Capturing is compulsory', x: 'To capture, jump over an enemy piece next to you onto the empty square just behind it. If you can capture, you must. You cannot make a different move.', pcs: s.pcs, mark: s.mark });
+    pm = {}; pm[qsq(v, r0, cc)] = 'w'; pm[qsq(v, r0 + 1, cc + 1)] = 'b';
+    s = mk(pm, v.menBack ? [qsq(v, r0 + 2, cc + 2)] : [], [qsq(v, r0 + 1, cc + 1)]);
+    pages.push({ t: v.menBack ? 'Men can capture backwards' : 'Men capture forwards only', x: v.menBack ? 'In this game a man can also jump backwards over an enemy piece. The white man here can take the black piece behind it.' : 'In this game a man can only capture forwards. The black piece behind this white man is safe from it.', pcs: s.pcs, mark: s.mark });
+    var kc = firstDark(v, (n >> 1), 2, n - 3); pm = {}; pm[qsq(v, n >> 1, kc)] = 'W';
+    if (v.flying) {
+      var kr = n - 1, k0 = firstDark(v, kr, 0, 2), dots = [], rr = kr, cq = k0;
+      pm = {}; pm[qsq(v, kr, k0)] = 'W';
+      for (i = 1; i <= 5; i++) dots.push(qsq(v, kr - i, k0 + i));
+      s = mk(pm, dots);
+      pages.push({ t: 'The flying king', x: 'When a man reaches the far row it becomes a king. Here a king is a FLYING king: it can move any number of empty squares along a diagonal, forwards or backwards, like a bishop in chess.', pcs: s.pcs, mark: s.mark });
+      pm = {}; pm[qsq(v, kr, k0)] = 'W'; pm[qsq(v, kr - 3, k0 + 3)] = 'b';
+      s = mk(pm, [qsq(v, kr - 4, k0 + 4), qsq(v, kr - 5, k0 + 5)], [qsq(v, kr - 3, k0 + 3)]);
+      pages.push({ t: 'Flying king captures', x: 'A flying king can jump an enemy piece from far away. It flies along the diagonal, jumps over ONE enemy piece, and may land on any empty square behind it.', pcs: s.pcs, mark: s.mark });
+    } else {
+      var d = [], q = qsq(v, n >> 1, kc), dd = [[-1, -1], [-1, 1], [1, -1], [1, 1]];
+      dd.forEach(function (a) { d.push(qsq(v, (n >> 1) + a[0], kc + a[1])); });
+      s = mk(pm, d);
+      pages.push({ t: 'The king', x: 'When a man reaches the far row it becomes a king, shown with a crown. A king moves and captures one square at a time, forwards or backwards.', pcs: s.pcs, mark: s.mark });
+    }
+    /* choice rule demo: X takes one piece, Y takes two */
+    var done = false;
+    for (var rr0 = n - 2; rr0 >= n - 3 && !done; rr0--) for (var Yc = 2; Yc <= n - 5 && !done; Yc++) {
+      if (!E.isDark(v, rr0, Yc)) continue;
+      pm = {}; pm[qsq(v, rr0, Yc)] = 'w'; pm[qsq(v, rr0, Yc + 2)] = 'w';
+      pm[qsq(v, rr0 - 1, Yc - 1)] = 'b'; pm[qsq(v, rr0 - 3, Yc - 1)] = 'b'; pm[qsq(v, rr0 - 1, Yc + 3)] = 'b';
+      s = mk(pm, [qsq(v, rr0 - 2, Yc - 2), qsq(v, rr0 - 4, Yc), qsq(v, rr0 - 2, Yc + 4)], [qsq(v, rr0 - 1, Yc - 1), qsq(v, rr0 - 3, Yc - 1), qsq(v, rr0 - 1, Yc + 3)]);
+      done = true;
+    }
+    pages.push({ t: v.majority ? 'You must take the most' : 'You choose which capture', x: v.majority ? 'White has two captures here: the right man takes one piece, the left man takes two. In this game you MUST play the capture that takes the most pieces, so you must play the left man.' : 'White has two captures here: the right man takes one piece, the left man takes two. In this game you may choose either one, as long as you capture. Whatever you choose, you must finish all the jumps of that piece.', pcs: s.pcs, mark: s.mark });
+    var cr = firstDark(v, 2, 0, n - 3); pm = {}; pm[qsq(v, 2, cr)] = 'w'; pm[qsq(v, 1, cr + 1)] = 'b';
+    s = mk(pm, [qsq(v, 0, cr + 2)], [qsq(v, 1, cr + 1)]);
+    var crownTxt = v.crown === 'stop' ? 'If a man jumps onto the last row it becomes a king and its turn ends there, even if a king could jump again.'
+      : v.crown === 'continue' ? 'If a man jumps onto the last row in the middle of a capture, it becomes a king at once and keeps capturing as a king in the same turn.'
+      : 'If a man only passes over the last row in the middle of a capture, it is NOT crowned. It becomes a king only when its move ends on the last row.';
+    pages.push({ t: 'Becoming a king', x: crownTxt, pcs: s.pcs, mark: s.mark });
+    pages.push({ t: 'How to win', x: 'You win when your opponent has no pieces left, or when they cannot make a move. The game is a draw if the same position happens three times, or if only kings move for a long time with no capture.', pcs: start, mark: {} });
+    return pages;
+  }
+  function rlAllRows() {
+    var rows = [];
+    E.VARIANT_ORDER.forEach(function (id) { RULES[id].countries.forEach(function (c) { rows.push({ c: c, id: id }); }); });
+    COMING.forEach(function (c) { rows.push({ c: c, id: null }); });
+    rows.sort(function (a, b) { return a.c < b.c ? -1 : 1; });
+    return rows;
+  }
+  function renderRlList() {
+    var html = '', q = ($('rlSearch').value || '').trim().toLowerCase();
+    Array.prototype.forEach.call($('rlTabs').children, function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-val') === RL.tab)); });
+    $('rlSearch').hidden = RL.tab !== 'country';
+    if (RL.tab === 'country') {
+      rlAllRows().forEach(function (r) {
+        if (q && r.c.toLowerCase().indexOf(q) < 0) return;
+        if (!r.id) { html += '<button type="button" class="lnrow" disabled><span class="lnn">?</span><span><b>' + r.c + '</b><small>Rules coming later</small></span></button>'; return; }
+        var R = RULES[r.id];
+        html += '<button type="button" class="lnrow" data-v="' + r.id + '"><span class="lnn">' + R.n + '</span><span><b>' + r.c + '</b><small>' + R.name + ' · ' + R.short + '</small></span>' + (cfg.variant === r.id ? '<span class="lnfree">Selected</span>' : '') + '</button>';
+      });
+      if (!html) html = '<p class="hempty">No country found. Try another name.</p>';
+    } else {
+      E.VARIANT_ORDER.forEach(function (id) {
+        var R = RULES[id];
+        html += '<button type="button" class="lnrow" data-v="' + id + '"><span class="lnn">' + R.n + '</span><span><b>' + R.name + '</b><small>' + R.countries.slice(0, 4).join(', ') + (R.countries.length > 4 ? '...' : '') + '</small></span>' + (cfg.variant === id ? '<span class="lnfree">Selected</span>' : '') + '</button>';
+      });
+    }
+    $('rlRows').innerHTML = html;
+  }
+  function showRules() {
+    RL.id = null; $('rlPage').hidden = true; $('rlList').hidden = false;
+    renderRlList();
+    $('menu').hidden = true; $('game').hidden = true; $('history').hidden = true; $('learn').hidden = true; $('rules').hidden = false;
+    window.scrollTo(0, 0);
+  }
+  function showRuleDetail(id) {
+    var R = RULES[id], v = E.VARIANTS[id];
+    RL.id = id; RL.p = 0; RL.pages = rulePages(id);
+    var per = E.rowsPerSide(v) * v.n / 2;
+    $('rlHead').innerHTML = '<h3>' + R.name + '</h3><p>' + R.note + '</p><p class="rlc">Played in: ' + R.countries.join(', ') + '</p>' +
+      '<div class="chips"><span>' + v.n + 'x' + v.n + ' board</span><span>' + per + ' men each</span><span>Men capture ' + (v.menBack ? 'both ways' : 'forwards only') + '</span><span>' + (v.flying ? 'Flying kings' : 'Short kings') + '</span><span>' + (v.majority ? 'Must take the most' : 'Choose any capture') + '</span></div>';
+    $('rlList').hidden = true; $('rlPage').hidden = false;
+    showRulePage();
+    window.scrollTo(0, 0);
+  }
+  function showRulePage() {
+    var pg = RL.pages[RL.p], v = E.VARIANTS[RL.id];
+    drawMiniV($('rlBoard'), v, pg.pcs, pg.mark);
+    $('rlPT').textContent = pg.t; $('rlPX').textContent = pg.x;
+    $('rlCount').textContent = (RL.p + 1) + ' / ' + RL.pages.length;
+    $('rlPrev').disabled = RL.p === 0;
+    $('rlNext').disabled = RL.p === RL.pages.length - 1;
+    $('rlPlay').textContent = cfg.variant === RL.id ? 'Playing these rules' : 'Play with these rules';
+  }
+  $('openRules').addEventListener('click', showRules);
+  $('rlBack').addEventListener('click', function () { if (RL.id) { showRules(); return; } $('rules').hidden = true; $('menu').hidden = false; syncMenu(); });
+  $('rlTabs').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; RL.tab = b.getAttribute('data-val'); renderRlList(); });
+  $('rlSearch').addEventListener('input', renderRlList);
+  $('rlRows').addEventListener('click', function (e) { var b = e.target.closest('.lnrow'); if (!b || !b.getAttribute('data-v')) return; showRuleDetail(b.getAttribute('data-v')); });
+  $('rlPrev').addEventListener('click', function () { if (RL.p > 0) { RL.p--; showRulePage(); } });
+  $('rlNext').addEventListener('click', function () { if (RL.p < RL.pages.length - 1) { RL.p++; showRulePage(); } });
+  $('rlPlay').addEventListener('click', function () {
+    cfg.variant = RL.id; saveCfg();
+    $('rules').hidden = true; $('menu').hidden = false; syncMenu(); window.scrollTo(0, 0);
+  });
+
 
   syncMenu();
 })();
@@ -1578,9 +1818,33 @@ CH.forEach(function (c) { c.introC = CI[c.n]; });
 })();
 </script>
 <script>
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
-}
+(function () {
+  var note = document.getElementById('offNote');
+  function setNote(t) { if (note) note.textContent = t; }
+  if ('serviceWorker' in navigator && window.caches) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js')
+        .then(function () { return navigator.serviceWorker.ready; })
+        .then(function () { return caches.keys(); })
+        .then(function (k) { setNote(k.length ? 'Ready to play offline.' : 'Open this game once with internet to play offline later.'); })
+        .catch(function () { setNote('Open this game once with internet to play offline later.'); });
+    });
+  } else {
+    setNote('Offline play needs Chrome. Open this game in Chrome and tap Add to Home screen.');
+  }
+  /* Chrome's "Desktop site" mode makes the page 980px wide on a phone. Scale it back to phone size and explain. */
+  var sw = screen.width, iw = window.innerWidth;
+  if (sw && sw <= 700 && iw >= sw * 1.6) {
+    var z = Math.min(iw / sw, 3), wrap = document.querySelector('.wrap');
+    if (wrap) wrap.style.zoom = String(z);
+    var bar = document.createElement('div');
+    bar.setAttribute('role', 'status');
+    bar.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:99;background:#2a2a2e;color:#f2f2f2;font:14px/1.4 system-ui,sans-serif;padding:10px 14px;display:flex;gap:10px;align-items:center;justify-content:space-between;border-top:1px solid #555;zoom:' + z;
+    bar.innerHTML = '<span>Desktop site is on. For the best view, tap the Chrome menu (three dots) and turn off <b>Desktop site</b>.</span><button type="button" style="flex:none;background:#f2f2f2;color:#111;border:0;border-radius:6px;padding:8px 12px;font:600 13px system-ui,sans-serif">OK</button>';
+    bar.querySelector('button').onclick = function () { bar.remove(); };
+    document.body.appendChild(bar);
+  }
+})();
 </script>
 </body>
 </html>
